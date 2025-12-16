@@ -1,0 +1,16 @@
+# .gitignore 파일 생성/수정
+cat >> .gitignore << 'EOF'
+# 가상환경
+.venv/
+venv/
+env/
+
+# Python 캐시
+__pycache__/
+*.py[cod]
+*.so
+
+# IDE
+.vscode/
+.idea/
+EOF
